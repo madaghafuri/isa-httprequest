@@ -1,0 +1,15 @@
+﻿{
+  "Descriptor": {
+    "UId": "a67fab57-43c7-4e65-bed9-c869d68ddfcf",
+    "Name": "SystemDesigner",
+    "ModifiedOnUtc": "\/Date(1695802725000)\/",
+    "Parent": {
+      "UId": "30eb596d-9981-4116-ac6c-daf1060716f4",
+      "Name": "SystemDesigner"
+    },
+    "ExtendParent": true,
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "System designer",
+    "DependsOn": []
+  }
+}

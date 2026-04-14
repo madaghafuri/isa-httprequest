@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "207b9901-0a89-40c0-9c93-b2c90563b6a6",
+    "Name": "ISACreatioIntegration",
+    "ModifiedOnUtc": "\/Date(1699258673000)\/",
+    "ManagerName": "SourceCodeSchemaManager",
+    "Caption": "Creatio Integration",
+    "DependsOn": []
+  }
+}

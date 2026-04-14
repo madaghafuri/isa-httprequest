@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "c4045501-f215-4677-8eb9-cf450d5cd779",
+    "Name": "ISASFTPService",
+    "ModifiedOnUtc": "\/Date(1696320250000)\/",
+    "ManagerName": "SourceCodeSchemaManager",
+    "Caption": "SFTP Service",
+    "DependsOn": []
+  }
+}

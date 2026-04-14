@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "9ff70eb9-60c8-43ab-8c6a-e1a822ba6497",
+    "Name": "ISABPClearIntegrationLog",
+    "ModifiedOnUtc": "\/Date(1697429199000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Clear Log",
+    "DependsOn": []
+  }
+}

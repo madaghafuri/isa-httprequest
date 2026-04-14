@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="LocalizableStrings.ChatSettingsCaption.Value" Value="Chat settings" />
+			<Item Name="LocalizableStrings.DuplicatesSettingsLinkCaption.Value" Value="Setup duplicates rules" />
+			<Item Name="LocalizableStrings.ExtAccessSectionCaption.Value" Value="External access" />
+			<Item Name="LocalizableStrings.FileImportLinkCaption.Value" Value="Data import" />
+			<Item Name="LocalizableStrings.IntegrationLogLinkCaption.Value" Value="Integration Log" />
+			<Item Name="LocalizableStrings.LanguageSectionCaption.Value" Value="Languages" />
+			<Item Name="LocalizableStrings.LdapLinkCaption.Value" Value="LDAP integration setup" />
+			<Item Name="LocalizableStrings.MLModelSectionCaption.Value" Value="ML models" />
+			<Item Name="LocalizableStrings.OAuthSectionCaption.Value" Value="OAuth 2.0 integrated applications" />
+			<Item Name="LocalizableStrings.PortalFunctionalRolesLinkCaption.Value" Value="Portal functional roles" />
+			<Item Name="LocalizableStrings.PortalMainPageManagementLinkCaption.Value" Value="Set up portal main page" />
+			<Item Name="LocalizableStrings.PortalOrganizationalRolesLinkCaption.Value" Value="Portal organizational roles" />
+			<Item Name="LocalizableStrings.PortalOrganizationSetupLinkCaption.Value" Value="Set up portal organization page" />
+			<Item Name="LocalizableStrings.PortalSetupCaption.Value" Value="Portal setup" />
+			<Item Name="LocalizableStrings.PortalUsersLinkCaption.Value" Value="Portal users" />
+			<Item Name="LocalizableStrings.ProcessLogCustomLinkCaption.Value" Value="Integration Log" />
+			<Item Name="LocalizableStrings.ScoringModelCaption.Value" Value="Scoring models" />
+			<Item Name="LocalizableStrings.SsoSettingsCaption.Value" Value="Single Sign On configuration" />
+			<Item Name="LocalizableStrings.SspProfileContactSetupLinkCaption.Value" Value="Set up portal user profile page" />
+			<Item Name="LocalizableStrings.TranslationSectionCaption.Value" Value="Translation" />
+			<Item Name="LocalizableStrings.WebServicesCaption.Value" Value="Web services integration setup" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Integration Log" />
+			<Item Name="Columns.ISADuration.Caption" Value="Duration" />
+			<Item Name="Columns.ISAEndDate.Caption" Value="End Date" />
+			<Item Name="Columns.ISAEndpoint.Caption" Value="Endpoint" />
+			<Item Name="Columns.ISAMessage.Caption" Value="Message" />
+			<Item Name="Columns.ISAMethod.Caption" Value="Method" />
+			<Item Name="Columns.ISARecordId.Caption" Value="Record Id" />
+			<Item Name="Columns.ISARequestBody.Caption" Value="Request Body" />
+			<Item Name="Columns.ISARequestCookie.Caption" Value="Request Cookies" />
+			<Item Name="Columns.ISARequestHeader.Caption" Value="Request Header" />
+			<Item Name="Columns.ISARequestQueryString.Caption" Value="Request Query String" />
+			<Item Name="Columns.ISAResponseBody.Caption" Value="Response Body" />
+			<Item Name="Columns.ISAResponseCookie.Caption" Value="Response Cookie" />
+			<Item Name="Columns.ISAResponseHeader.Caption" Value="Response Header" />
+			<Item Name="Columns.ISASection.Caption" Value="Section" />
+			<Item Name="Columns.ISAStartDate.Caption" Value="Start Date" />
+			<Item Name="Columns.ISAStatus.Caption" Value="Status" />
+			<Item Name="Columns.ISAStatusCode.Caption" Value="Status Code" />
+			<Item Name="Columns.ISASuccess.Caption" Value="Success" />
+			<Item Name="Columns.ISAType.Caption" Value="Type" />
+			<Item Name="Columns.ISAUrl.Caption" Value="URL" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+		</Items>
+	</Group>
+</Resources>

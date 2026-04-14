@@ -1,0 +1,51 @@
+= MetaData.Schema.UId "711e7e5a-86ec-4743-a359-6566392e26bb"
+= MetaData.Schema.A2 "ISAIntegrationLogInFolder"
+= MetaData.Schema.A5 "8e4c9bb4-c3be-4391-9825-068cb0afab8c"
+= MetaData.Schema.B6 "9b0fe05a-ced5-c4bb-c25b-54f1ad470971"
+= MetaData.Schema.B8 "8.0.7.3864"
+= MetaData.Schema.EG1.UId "fd359c34-592b-492a-a0bf-c0ee503e1dcb"
+= MetaData.Schema.EG1.A2 "ISAIntegrationLogInFolderEventsProcess"
+= MetaData.Schema.EG1.A5 "8e4c9bb4-c3be-4391-9825-068cb0afab8c"
+= MetaData.Schema.EG1.B1 []
+= MetaData.Schema.EG1.B3 []
++ MetaData.Schema.EG1.B8 "8.0.7.3864"
+= MetaData.Schema.EG1.FJ1 []
++ MetaData.Schema.EG1.BK8 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK3 []
+= MetaData.Schema.EG1.BK4 []
++ MetaData.Schema.EG1.Labels []
++ MetaData.Schema.D17 true
+= MetaData.Schema.D8 "4f63bafb-e9e7-4082-b92e-66b97c14017c"
+= MetaData.Schema.D2.["9e46bb69-9788-423c-b7cd-4c624081082d"].S4 "d684688b-70eb-4088-9f35-839710a1e7aa"
++ MetaData.Schema.D2 {
+  "UId": "99cedf1a-2e71-4872-9aa2-96e4826957ef",
+  "A2": "ISAIntegrationLog",
+  "A3": "711e7e5a-86ec-4743-a359-6566392e26bb",
+  "A4": "711e7e5a-86ec-4743-a359-6566392e26bb",
+  "A5": "8e4c9bb4-c3be-4391-9825-068cb0afab8c",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "86b7a29c-adee-46e0-84b5-9a5d52a5e71b",
+  "E2": 1,
+  "E5": false,
+  "E9": true,
+  "E17": "ISAIntegrationLogId",
+  "E18": "ISAIntegrationLogName"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","9e46bb69-9788-423c-b7cd-4c624081082d","3fabd836-6a53-4d8d-9069-6df88d9dae1e","99cedf1a-2e71-4872-9aa2-96e4826957ef"]
+= MetaData.Schema.D36.A3 "711e7e5a-86ec-4743-a359-6566392e26bb"
+= MetaData.Schema.D36.BS1 true
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["9e46bb69-9788-423c-b7cd-4c624081082d"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

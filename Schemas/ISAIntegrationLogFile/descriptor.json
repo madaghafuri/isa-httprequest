@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "ea0430b8-66c7-439f-9e08-37a481a809e5",
+    "Name": "ISAIntegrationLogFile",
+    "ModifiedOnUtc": "\/Date(1695802384000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Integration Log attachment",
+    "DependsOn": []
+  }
+}

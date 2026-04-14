@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "5be8c724-a664-4b80-91c2-c4570da2e490",
+    "Name": "ISAIntegrationLogInTag",
+    "ModifiedOnUtc": "\/Date(1695802390000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Integration Log section record tag",
+    "DependsOn": []
+  }
+}

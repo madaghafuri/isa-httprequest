@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "622cf46e-242c-47ab-99ef-e8dd107901a3",
+    "Name": "ISAHttpRequest",
+    "ModifiedOnUtc": "\/Date(1725844853000)\/",
+    "ManagerName": "SourceCodeSchemaManager",
+    "Caption": "Http Request Helper",
+    "DependsOn": []
+  }
+}

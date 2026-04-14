@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "991e7857-9c24-4fee-a455-4683f47342ec",
+    "Name": "ISAIntegrationLog117bb4feSection",
+    "ModifiedOnUtc": "\/Date(1695803095000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Integration Log\"",
+    "DependsOn": []
+  }
+}

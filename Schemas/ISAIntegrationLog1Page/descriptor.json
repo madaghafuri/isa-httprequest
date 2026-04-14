@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "7960f52b-05e7-4bf2-9953-f933158a1b85",
+    "Name": "ISAIntegrationLog1Page",
+    "ModifiedOnUtc": "\/Date(1725845846000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Integration Log\"",
+    "DependsOn": []
+  }
+}

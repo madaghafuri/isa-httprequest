@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Integration Log&quot;" />
+			<Item Name="LocalizableStrings.ESNTabCaption.Value" Value="Feed" />
+			<Item Name="LocalizableStrings.SubscribeCaption.Value" Value="Follow the feed" />
+			<Item Name="LocalizableStrings.SubscribedInformationDialog.Value" Value="You are now following feed: {0}" />
+			<Item Name="LocalizableStrings.Tab248873a1TabLabelGroup2ebc432eGroupCaption.Value" Value="Request &amp; Response Info" />
+			<Item Name="LocalizableStrings.Tab248873a1TabLabelGroup4037e2a6GroupCaption.Value" Value="General Info" />
+			<Item Name="LocalizableStrings.Tab248873a1TabLabelTabCaption.Value" Value="INFO" />
+			<Item Name="LocalizableStrings.Tabc69a886eTabLabelGroup12a966cfGroupCaption.Value" Value="Request &amp; Response Info" />
+			<Item Name="LocalizableStrings.Tabc69a886eTabLabelGroup58ce74b8GroupCaption.Value" Value="General Info" />
+			<Item Name="LocalizableStrings.Tabc69a886eTabLabelGroup88f13e3fGroupCaption.Value" Value="Response Info" />
+			<Item Name="LocalizableStrings.Tabc69a886eTabLabelTabCaption.Value" Value="Info" />
+			<Item Name="LocalizableStrings.TimelineTabCaption.Value" Value="Timeline" />
+			<Item Name="LocalizableStrings.UnsubscribeCaption.Value" Value="Unfollow the feed" />
+			<Item Name="LocalizableStrings.UnsubscribedInformationDialog.Value" Value="You have stopped following feed: {0}" />
+		</Items>
+	</Group>
+</Resources>

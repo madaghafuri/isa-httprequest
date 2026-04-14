@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "711e7e5a-86ec-4743-a359-6566392e26bb",
+    "Name": "ISAIntegrationLogInFolder",
+    "ModifiedOnUtc": "\/Date(1695802387000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Integration Log in Folder",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "744d5c36-4a92-441a-90ec-006f5c0fa1fd",
+    "Name": "ISAIntegrationLogService",
+    "ModifiedOnUtc": "\/Date(1725856851000)\/",
+    "ManagerName": "SourceCodeSchemaManager",
+    "Caption": "Integration Log Service",
+    "DependsOn": []
+  }
+}
